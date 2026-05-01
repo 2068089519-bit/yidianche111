@@ -11,15 +11,57 @@
         </div>
       </div>
       <div class="user_info">
-        <div class="user_info_base">
-          <div class="user_info_head_pic">
-            <img src="../images/photo.png" alt />
+        <div class="user_dropdown" :class="{ 'is-active': showUserMenu }">
+          <div class="user_trigger" @click="toggleUserMenu">
+            <div class="user_avatar">
+              <img :src="userInfo.avatar" alt="头像" />
+              <div class="status_dot" :class="userInfo.status === 'online' ? 'online' : 'offline'"></div>
+            </div>
+            <div class="user_info_text">
+              <div class="user_name">{{ userInfo.username }}</div>
+              <div class="user_level">
+                <span class="level_badge">{{ userInfo.memberLevel }}</span>
+              </div>
+            </div>
+            <div class="dropdown_arrow" :class="{ 'rotated': showUserMenu }">▼</div>
           </div>
-          <div>
-            <div class="user_info_nickname">张三</div>
-            <div>
-              <span class="user_info_account_status">黄金会员</span>
-              <span class="user_info_exit" @click="handleLogout">退出</span>
+          <div class="user_menu" v-show="showUserMenu">
+            <div class="menu_header">
+              <div class="menu_avatar">
+                <img :src="userInfo.avatar" alt="头像" />
+              </div>
+              <div class="menu_info">
+                <div class="menu_name">{{ userInfo.username }}</div>
+                <div class="menu_level">{{ userInfo.memberLevel }}</div>
+              </div>
+            </div>
+            <div class="menu_items">
+              <div class="menu_item" @click="goToAccountInfo">
+                <span class="menu_icon">👤</span>
+                <span class="menu_text">账号信息</span>
+              </div>
+              <div class="menu_item" @click="goToAccountStatus">
+                <span class="menu_icon">📊</span>
+                <span class="menu_text">账号状态</span>
+              </div>
+              <div class="menu_item" @click="goToFavorites">
+                <span class="menu_icon">❤️</span>
+                <span class="menu_text">我的收藏</span>
+              </div>
+              <div class="menu_item" @click="goToOrders">
+                <span class="menu_icon">📋</span>
+                <span class="menu_text">我的订单</span>
+              </div>
+              <div class="menu_item" @click="openSettings">
+                <span class="menu_icon">⚙️</span>
+                <span class="menu_text">设置</span>
+              </div>
+            </div>
+            <div class="menu_footer">
+              <div class="menu_item logout" @click="handleLogout">
+                <span class="menu_icon">🚪</span>
+                <span class="menu_text">退出登录</span>
+              </div>
             </div>
           </div>
         </div>
@@ -95,7 +137,10 @@
 .header {
   width: 100%;
   height: 70px;
-  background: #2b2b2b;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1000;
 }
 .my_center {
   width: 1180px;
@@ -107,57 +152,14 @@
 }
 .logo {
   width: 130px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.logo:hover {
+  transform: scale(1.02);
 }
 .logo img {
   width: 100%;
-}
-.user_info_nickname{
-  font-size: 16px;
-  padding-bottom: 5px;
-}
-.user_info_base {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: white;
-  font-size: 14px;
-  cursor: pointer;
-}
-.user_info_head_pic {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  margin-right: 20px;
-}
-.user_info_head_pic img {
-  width: 100%;
-  border-radius: 50%;
-}
-.user_info_account_status {
-  display: inline-block;
-  font-size: 12px;
-  padding: 3px 10px;
-  background: linear-gradient(135deg, #ffd700 0%, #ffb700 100%);
-  color: #8b4513;
-  border-radius: 4px;
-  font-weight: 600;
-}
-.user_info_mail {
-  height: 12px;
-}
-.user_info_exit{
-  display: inline-block;
-  position: relative;
-  margin-left: 10px;
-}
-.user_info_exit::before{
-  content: '';
-  position: absolute;
-  left: -5px;
-  width: 10px;
-  height: 10px;
-  bottom: 4px;
-  border-left:1px solid #707070;
 }
 
 .header-center {
@@ -169,7 +171,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 10px 20px;
+  padding: 10px 24px;
   background: rgba(255, 255, 255, 0.1);
   border-radius: 25px;
   color: rgba(255, 255, 255, 0.8);
@@ -190,6 +192,213 @@
 
 .search-btn span {
   font-size: 14px;
+}
+
+.user_info {
+  position: relative;
+}
+
+.user_dropdown {
+  position: relative;
+}
+
+.user_trigger {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.user_trigger:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.user_dropdown.is-active .user_trigger {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.user_avatar {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+}
+
+.user_avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.status_dot {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid #1a1a2e;
+  background: #999;
+}
+
+.status_dot.online {
+  background: #4ade80;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.user_info_text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.user_name {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+}
+
+.user_level {
+  display: flex;
+  align-items: center;
+}
+
+.level_badge {
+  padding: 2px 8px;
+  background: linear-gradient(135deg, #ffd700 0%, #ffb700 100%);
+  color: #8b4513;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.dropdown_arrow {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.6);
+  transition: transform 0.3s;
+}
+
+.dropdown_arrow.rotated {
+  transform: rotate(180deg);
+}
+
+.user_menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  width: 240px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  animation: slideDown 0.2s ease;
+  z-index: 1001;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menu_header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.menu_avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.menu_avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.menu_info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu_name {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+
+.menu_level {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.menu_items {
+  padding: 8px 0;
+}
+
+.menu_item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.menu_item:hover {
+  background: #f8f9fa;
+}
+
+.menu_icon {
+  width: 24px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.menu_text {
+  font-size: 14px;
+  color: #333;
+}
+
+.menu_footer {
+  border-top: 1px solid #f0f0f0;
+  padding: 8px 0;
+}
+
+.menu_item.logout {
+  color: #ff6565;
+}
+
+.menu_item.logout:hover {
+  background: #fff5f5;
+}
+
+.menu_item.logout .menu_text {
+  color: #ff6565;
 }
 
 .search-modal {
@@ -442,9 +651,23 @@
   box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
 }
 
-.logo {
-  width: 130px;
-  cursor: pointer;
+@media (max-width: 1200px) {
+  .my_center {
+    width: 100%;
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-center {
+    display: none;
+  }
+  
+  .user_name,
+  .user_level,
+  .dropdown_arrow {
+    display: none;
+  }
 }
 </style>
 
@@ -460,19 +683,37 @@ interface SearchCar {
   brand: string;
 }
 
+interface UserInfo {
+  username: string;
+  avatar: string;
+  memberLevel: string;
+  status: string;
+}
+
 export default Vue.extend({
   name: "Header",
   data() {
     return {
       showSearchModal: false,
+      showUserMenu: false,
       searchKeyword: "",
       searchResults: [] as SearchCar[],
       hotTags: ["奔驰", "宝马", "奥迪", "SUV", "20万", "30万", "商务", "家用"],
-      allCars: [] as SearchCar[]
+      allCars: [] as SearchCar[],
+      userInfo: {
+        username: "一点车用户",
+        avatar: "../images/photo.png",
+        memberLevel: "黄金会员",
+        status: "online"
+      } as UserInfo
     };
   },
   created() {
     this.initCarData();
+    this.addDocumentClickListener();
+  },
+  beforeDestroy() {
+    this.removeDocumentClickListener();
   },
   methods: {
     initCarData() {
@@ -575,6 +816,21 @@ export default Vue.extend({
         }
       ];
     },
+    addDocumentClickListener() {
+      document.addEventListener("click", this.handleDocumentClick);
+    },
+    removeDocumentClickListener() {
+      document.removeEventListener("click", this.handleDocumentClick);
+    },
+    handleDocumentClick(event: MouseEvent) {
+      const target = event.target as HTMLElement;
+      if (!target.closest(".user_dropdown")) {
+        this.showUserMenu = false;
+      }
+    },
+    toggleUserMenu() {
+      this.showUserMenu = !this.showUserMenu;
+    },
     handleSearch() {
       const keyword = this.searchKeyword.trim().toLowerCase();
       if (!keyword) {
@@ -637,8 +893,31 @@ export default Vue.extend({
       this.closeSearch();
       this.$router.push(`/admin/carDetail/${carId}`);
     },
+    goToAccountInfo() {
+      this.showUserMenu = false;
+      this.$router.push("/admin/accountinfo");
+    },
+    goToAccountStatus() {
+      this.showUserMenu = false;
+      this.$router.push("/admin/accountstatus");
+    },
+    goToFavorites() {
+      this.showUserMenu = false;
+      alert("我的收藏功能开发中...");
+    },
+    goToOrders() {
+      this.showUserMenu = false;
+      alert("我的订单功能开发中...");
+    },
+    openSettings() {
+      this.showUserMenu = false;
+      alert("设置功能开发中...");
+    },
     handleLogout() {
-      this.$router.push("/login");
+      this.showUserMenu = false;
+      if (confirm("确定要退出登录吗？")) {
+        this.$router.push("/login");
+      }
     }
   },
   watch: {
@@ -652,5 +931,3 @@ export default Vue.extend({
   }
 });
 </script>
-
-
