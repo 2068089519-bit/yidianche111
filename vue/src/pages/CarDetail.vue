@@ -369,6 +369,496 @@ export default Vue.extend({
               tags: ["操控好", "动力强", "科技感强"]
             }
           ]
+        },
+        "3": {
+          id: 3,
+          name: "奥迪 A6L",
+          price: "42.79-65.68",
+          priceRange: "厂商指导价",
+          mainImage: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A6L%20executive%20sedan%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          images: [
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A6L%20executive%20sedan%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A6L%20side%20view%20black%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A6L%20rear%20view%20black%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A6L%20interior%20tech%20design%20professional%20car%20photo&image_size=landscape_4_3"
+          ],
+          tags: ["中大型车", "商务", "科技", "豪华"],
+          description: "奥迪A6L是一款中大型豪华商务轿车，以其科技感十足的内饰和稳重的外观著称。搭载2.0T和3.0T发动机，提供强劲的动力输出。奥迪A6L是商务人士的首选车型之一，在国内公务用车市场占据重要地位。",
+          advantages: [
+            { icon: "🔬", title: "科技内饰", description: "虚拟座舱+MMI双屏触控系统，科技感拉满" },
+            { icon: "👔", title: "商务典范", description: "稳重大气的外观设计，商务场合尽显尊贵" },
+            { icon: "⚡", title: "动力强劲", description: "3.0T V6发动机，340马力，百公里加速5.6秒" },
+            { icon: "🛡️", title: "安全配置", description: "奥迪预安全系统，全场景主动安全防护" }
+          ],
+          specs: {
+            level: "中大型车",
+            bodyType: "三厢车",
+            fuelType: "汽油",
+            transmission: "双离合",
+            displacement: "2.0T/3.0T",
+            maxPower: "340马力",
+            driveType: "前置前驱/四驱",
+            seats: "5座"
+          },
+          reviews: [
+            {
+              userName: "刘总",
+              date: "2024-02-28",
+              rating: 5,
+              title: "商务用车首选",
+              content: "公司买了几辆A6L作为商务用车，非常满意。外观稳重大气，客户坐上去都觉得很有面子。内饰的科技感很强，虚拟座舱非常炫酷。2.0T的动力完全够用，高速行驶很稳。",
+              tags: ["外观大气", "科技感强", "商务首选"]
+            },
+            {
+              userName: "赵先生",
+              date: "2024-01-15",
+              rating: 4,
+              title: "家用也不错",
+              content: "本来是打算买给公司用的，现在自己也经常开。空间很大，后排坐三个人也不挤。双离合变速箱换挡很平顺，油耗也不高。唯一不满意的就是内饰的塑料感有点重。",
+              tags: ["空间大", "动力平顺", "油耗低"]
+            }
+          ]
+        },
+        "4": {
+          id: 4,
+          name: "丰田 凯美瑞",
+          price: "17.98-26.98",
+          priceRange: "厂商指导价",
+          mainImage: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Camry%20family%20sedan%20silver%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          images: [
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Camry%20family%20sedan%20silver%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Camry%20side%20view%20silver%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Camry%20rear%20view%20silver%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Camry%20interior%20comfortable%20design%20professional%20car%20photo&image_size=landscape_4_3"
+          ],
+          tags: ["中型车", "家用", "可靠", "省油"],
+          description: "丰田凯美瑞是一款中型家用轿车，以其可靠性、舒适性和燃油经济性著称。搭载2.0L和2.5L自然吸气发动机以及混动系统，提供平顺的驾驶体验。凯美瑞是全球最畅销的中型车之一，深受家庭用户喜爱。",
+          advantages: [
+            { icon: "🛡️", title: "品质可靠", description: "丰田TNGA架构，全球品质标准，开不坏的丰田" },
+            { icon: "⛽", title: "经济省油", description: "混动版综合油耗低至4.1L/100km，用车成本低" },
+            { icon: "🛋️", title: "舒适平顺", description: "自然吸气发动机+CVT变速箱，驾乘平顺舒适" },
+            { icon: "💰", title: "性价比高", description: "18万起售，配置丰富，家用轿车首选" }
+          ],
+          specs: {
+            level: "中型车",
+            bodyType: "三厢车",
+            fuelType: "汽油/混动",
+            transmission: "CVT/手自一体",
+            displacement: "2.0L/2.5L",
+            maxPower: "209马力",
+            driveType: "前置前驱",
+            seats: "5座"
+          },
+          reviews: [
+            {
+              userName: "陈女士",
+              date: "2024-03-05",
+              rating: 5,
+              title: "家用神车，非常满意",
+              content: "买凯美瑞主要是为了家用，现在用了半年非常满意。混动版油耗真的很低，市区开才5个油左右。空间很大，后排坐三个人也不挤。保养费用也便宜，丰田的品质确实让人放心。",
+              tags: ["油耗低", "空间大", "品质可靠"]
+            },
+            {
+              userName: "周先生",
+              date: "2024-02-10",
+              rating: 4,
+              title: "动力够用，舒适性好",
+              content: "2.0L的动力虽然不算强劲，但日常家用完全够用。CVT变速箱非常平顺，几乎感觉不到顿挫。隔音效果不错，高速上很安静。唯一的缺点就是内饰的科技感一般，塑料感有点重。",
+              tags: ["动力平顺", "舒适性好", "隔音不错"]
+            }
+          ]
+        },
+        "5": {
+          id: 5,
+          name: "奔驰 C级",
+          price: "32.52-37.73",
+          priceRange: "厂商指导价",
+          mainImage: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20C%20Class%20compact%20luxury%20sedan%20red%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          images: [
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20C%20Class%20compact%20luxury%20sedan%20red%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20C%20Class%20side%20view%20red%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20C%20Class%20rear%20view%20red%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20C%20Class%20interior%20luxury%20design%20professional%20car%20photo&image_size=landscape_4_3"
+          ],
+          tags: ["中型车", "豪华", "运动", "时尚"],
+          description: "奔驰C级是一款中型豪华轿车，以其时尚的外观和精致的内饰著称。搭载1.5T+48V轻混和2.0T发动机，提供出色的动力表现。奔驰C级是年轻人追求豪华品牌的首选，既有面子又有实力。",
+          advantages: [
+            { icon: "✨", title: "时尚外观", description: "小S级外观设计，LED大灯，时尚动感" },
+            { icon: "💎", title: "精致内饰", description: "64色氛围灯，柏林之声音响，豪华氛围感拉满" },
+            { icon: "⚡", title: "动力充沛", description: "1.5T+48V轻混系统，动力响应快，油耗经济" },
+            { icon: "🌟", title: "品牌价值", description: "三叉星徽标，彰显身份与品位" }
+          ],
+          specs: {
+            level: "中型车",
+            bodyType: "三厢车",
+            fuelType: "汽油+48V轻混",
+            transmission: "手自一体",
+            displacement: "1.5T/2.0T",
+            maxPower: "204马力",
+            driveType: "前置后驱/四驱",
+            seats: "5座"
+          },
+          reviews: [
+            {
+              userName: "林小姐",
+              date: "2024-03-12",
+              rating: 5,
+              title: "女生首选，颜值爆表",
+              content: "看了很多车最后还是选了C级，红色真的太好看了！内饰的氛围灯晚上特别漂亮，柏林之声音响效果也很棒。虽然是1.5T的，但动力完全够用，油门响应很积极。女生开真的很合适。",
+              tags: ["外观好看", "内饰精致", "动力够用"]
+            },
+            {
+              userName: "吴先生",
+              date: "2024-02-25",
+              rating: 4,
+              title: "品牌价值大于产品力",
+              content: "买C级主要是冲着奔驰的牌子。外观和内饰确实很漂亮，开出去有面子。但1.5T的动力确实有点弱，急加速的时候发动机声音也比较大。如果预算够还是建议上C260L或C300L。",
+              tags: ["外观好看", "品牌有面", "动力一般"]
+            }
+          ]
+        },
+        "6": {
+          id: 6,
+          name: "奔驰 GLC",
+          price: "42.78-53.13",
+          priceRange: "厂商指导价",
+          mainImage: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20GLC%20luxury%20SUV%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          images: [
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20GLC%20luxury%20SUV%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20GLC%20side%20view%20black%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20GLC%20rear%20view%20black%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20GLC%20interior%20luxury%20design%20professional%20car%20photo&image_size=landscape_4_3"
+          ],
+          tags: ["中型SUV", "豪华", "越野", "家用"],
+          description: "奔驰GLC是一款中型豪华SUV，以其豪华的内饰和出色的越野性能著称。搭载2.0T发动机，提供强劲的动力输出。GLC既有SUV的实用性，又有奔驰的豪华品质，是家庭用户的理想选择。",
+          advantages: [
+            { icon: "🏔️", title: "四驱越野", description: "4MATIC四驱系统，多种驾驶模式，轻松应对复杂路况" },
+            { icon: "🛋️", title: "豪华舒适", description: "真皮座椅，空气悬挂，乘坐体验一流" },
+            { icon: "👨‍👩‍👧‍👦", title: "家用首选", description: "5座布局，后备箱空间大，满足家庭出行需求" },
+            { icon: "🔧", title: "品质可靠", description: "奔驰品质，全球联保，售后服务有保障" }
+          ],
+          specs: {
+            level: "中型SUV",
+            bodyType: "SUV",
+            fuelType: "汽油+48V轻混",
+            transmission: "手自一体",
+            displacement: "2.0T",
+            maxPower: "258马力",
+            driveType: "前置四驱",
+            seats: "5座"
+          },
+          reviews: [
+            {
+              userName: "黄先生",
+              date: "2024-03-08",
+              rating: 5,
+              title: "家用豪华SUV首选",
+              content: "对比了X3和Q5L最后还是选了GLC。内饰确实是最豪华的，氛围灯晚上特别漂亮。2.0T的动力很充沛，四驱系统过弯也很稳。空间很大，后排坐三个成年人也不挤，家用非常合适。",
+              tags: ["内饰豪华", "动力充沛", "空间大"]
+            },
+            {
+              userName: "郑女士",
+              date: "2024-02-18",
+              rating: 4,
+              title: "外观大气，品牌有面",
+              content: "GLC的外观真的很大气，三叉星标也很有辨识度。内饰的质感很好，用料很扎实。唯一不满意的就是价格有点贵，而且优惠力度不大。如果预算够的话还是很值得买的。",
+              tags: ["外观大气", "内饰精致", "价格略高"]
+            }
+          ]
+        },
+        "7": {
+          id: 7,
+          name: "宝马 5系",
+          price: "43.65-56.25",
+          priceRange: "厂商指导价",
+          mainImage: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%205%20Series%20executive%20sedan%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          images: [
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%205%20Series%20executive%20sedan%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%205%20Series%20side%20view%20white%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%205%20Series%20rear%20view%20white%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%205%20Series%20interior%20luxury%20design%20professional%20car%20photo&image_size=landscape_4_3"
+          ],
+          tags: ["中大型车", "豪华", "商务", "运动"],
+          description: "宝马5系是一款中大型豪华轿车，以其出色的操控性能和豪华的内饰著称。搭载2.0T和3.0T发动机，提供强劲的动力输出。5系是宝马的旗舰轿车，在运动与舒适之间找到了完美平衡，商务和家用两相宜。",
+          advantages: [
+            { icon: "🏎️", title: "运动基因", description: "宝马精髓，精准操控，50:50前后配重" },
+            { icon: "🛋️", title: "豪华舒适", description: "真皮座椅，哈曼卡顿音响，行政级享受" },
+            { icon: "⚡", title: "强劲动力", description: "3.0T直列六缸，340马力，百公里加速5.1秒" },
+            { icon: "🎮", title: "科技配置", description: "IDrive 7系统，手势控制，全液晶仪表盘" }
+          ],
+          specs: {
+            level: "中大型车",
+            bodyType: "三厢车",
+            fuelType: "汽油",
+            transmission: "手自一体",
+            displacement: "2.0T/3.0T",
+            maxPower: "340马力",
+            driveType: "前置后驱/四驱",
+            seats: "5座"
+          },
+          reviews: [
+            {
+              userName: "孙先生",
+              date: "2024-03-20",
+              rating: 5,
+              title: "完美平衡的行政座驾",
+              content: "5系真的是一款完美的车，既有运动感又有舒适性。操控比E级好，舒适性又比A6L强，真的是找到了完美的平衡点。2.0T的动力完全够用，8AT变速箱非常聪明。",
+              tags: ["操控好", "舒适性好", "动力强"]
+            },
+            {
+              userName: "韩女士",
+              date: "2024-02-28",
+              rating: 4,
+              title: "商务家用都合适",
+              content: "老公买的5系，我偶尔也开。空间很大，后排坐三个人也不挤。外观大气，开出去谈生意也有面子。就是价格有点贵，而且保养费用也不低。",
+              tags: ["空间大", "外观大气", "商务首选"]
+            }
+          ]
+        },
+        "8": {
+          id: 8,
+          name: "宝马 X5",
+          price: "61.50-80.49",
+          priceRange: "厂商指导价",
+          mainImage: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%20X5%20luxury%20SUV%20silver%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          images: [
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%20X5%20luxury%20SUV%20silver%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%20X5%20side%20view%20silver%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%20X5%20rear%20view%20silver%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%20X5%20interior%20luxury%20design%20professional%20car%20photo&image_size=landscape_4_3"
+          ],
+          tags: ["中大型SUV", "豪华", "运动", "越野"],
+          description: "宝马X5是一款中大型豪华SUV，以其出色的操控性能和豪华的内饰著称。搭载2.0T和3.0T发动机，提供强劲的动力输出。X5是宝马SUV家族的旗舰车型，既有公路操控性，又有一定的越野能力。",
+          advantages: [
+            { icon: "🏎️", title: "公路王者", description: "SUV中的操控标杆，公路性能无与伦比" },
+            { icon: "🏔️", title: "越野能力", description: "xDrive智能四驱系统，轻松应对各种路况" },
+            { icon: "👨‍👩‍👧‍👦", title: "家用空间", description: "5座/7座可选，后备箱空间超大" },
+            { icon: "⚡", title: "强劲动力", description: "3.0T直列六缸，340马力，动力源源不断" }
+          ],
+          specs: {
+            level: "中大型SUV",
+            bodyType: "SUV",
+            fuelType: "汽油",
+            transmission: "手自一体",
+            displacement: "2.0T/3.0T",
+            maxPower: "340马力",
+            driveType: "前置四驱",
+            seats: "5座/7座"
+          },
+          reviews: [
+            {
+              userName: "何先生",
+              date: "2024-03-18",
+              rating: 5,
+              title: "SUV中的操控王者",
+              content: "开过很多SUV，X5的操控真的是最好的。转向精准，底盘扎实，过弯时感觉不像在开一辆这么大的车。3.0T的动力非常充沛，高速超车信心十足。唯一的缺点就是价格有点高。",
+              tags: ["操控好", "动力强", "底盘扎实"]
+            },
+            {
+              userName: "许女士",
+              date: "2024-02-22",
+              rating: 4,
+              title: "空间大，家用首选",
+              content: "家里人多，换了X5。空间真的很大，7座虽然第三排有点挤，但偶尔用用还是可以的。后备箱空间超大，装婴儿车和行李完全没问题。外观大气，开出去很有面子。",
+              tags: ["空间大", "外观大气", "家用首选"]
+            }
+          ]
+        },
+        "9": {
+          id: 9,
+          name: "奥迪 A4L",
+          price: "30.68-39.68",
+          priceRange: "厂商指导价",
+          mainImage: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A4L%20compact%20luxury%20sedan%20blue%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          images: [
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A4L%20compact%20luxury%20sedan%20blue%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A4L%20side%20view%20blue%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A4L%20rear%20view%20blue%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A4L%20interior%20tech%20design%20professional%20car%20photo&image_size=landscape_4_3"
+          ],
+          tags: ["中型车", "豪华", "运动", "时尚"],
+          description: "奥迪A4L是一款中型豪华轿车，以其时尚的外观和科技感十足的内饰著称。搭载2.0T发动机，提供强劲的动力输出。A4L是年轻人的第一台豪华轿车，性价比高，品质可靠。",
+          advantages: [
+            { icon: "✨", title: "时尚外观", description: "LED大灯，动态转向灯，颜值在线" },
+            { icon: "🎮", title: "科技内饰", description: "虚拟座舱，MMI触控系统，科技感强" },
+            { icon: "⚡", title: "动力充沛", description: "2.0T高低功率，双离合变速箱，换挡迅速" },
+            { icon: "💰", title: "性价比高", description: "30万起售，终端优惠大，入手门槛低" }
+          ],
+          specs: {
+            level: "中型车",
+            bodyType: "三厢车",
+            fuelType: "汽油",
+            transmission: "双离合",
+            displacement: "2.0T",
+            maxPower: "252马力",
+            driveType: "前置前驱/四驱",
+            seats: "5座"
+          },
+          reviews: [
+            {
+              userName: "谢先生",
+              date: "2024-03-15",
+              rating: 5,
+              title: "年轻人的第一台豪华车",
+              content: "工作三年，攒钱买了A4L，非常满意。外观时尚，蓝色真的很好看。内饰的虚拟座舱特别炫酷，科技感很强。2.0T高功率动力很充沛，双离合变速箱换挡很迅速。",
+              tags: ["外观好看", "科技感强", "动力强"]
+            },
+            {
+              userName: "丁女士",
+              date: "2024-02-20",
+              rating: 4,
+              title: "性价比不错的豪华车",
+              content: "对比了3系和C级，最后选了A4L，主要是因为性价比高。终端优惠很大，落地价比另外两个便宜不少。动力够用，空间也不错。就是内饰的塑料感有点重，不如C级精致。",
+              tags: ["性价比高", "动力够用", "空间不错"]
+            }
+          ]
+        },
+        "10": {
+          id: 10,
+          name: "奥迪 Q5L",
+          price: "39.75-48.88",
+          priceRange: "厂商指导价",
+          mainImage: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20Q5L%20luxury%20SUV%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          images: [
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20Q5L%20luxury%20SUV%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20Q5L%20side%20view%20white%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20Q5L%20rear%20view%20white%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20Q5L%20interior%20tech%20design%20professional%20car%20photo&image_size=landscape_4_3"
+          ],
+          tags: ["中型SUV", "豪华", "家用", "越野"],
+          description: "奥迪Q5L是一款中型豪华SUV，以其豪华的内饰和出色的越野性能著称。搭载2.0T发动机，提供强劲的动力输出。Q5L是奥迪最畅销的SUV车型之一，深受家庭用户喜爱。",
+          advantages: [
+            { icon: "🏔️", title: "四驱系统", description: "quattro ultra智能四驱，按需分配动力" },
+            { icon: "👨‍👩‍👧‍👦", title: "家用空间", description: "加长轴距，后排空间宽敞，家人乘坐舒适" },
+            { icon: "⚡", title: "动力充沛", description: "2.0T高低功率，动力响应积极" },
+            { icon: "💰", title: "性价比高", description: "终端优惠大，比GLC和X3便宜不少" }
+          ],
+          specs: {
+            level: "中型SUV",
+            bodyType: "SUV",
+            fuelType: "汽油",
+            transmission: "双离合",
+            displacement: "2.0T",
+            maxPower: "252马力",
+            driveType: "前置四驱",
+            seats: "5座"
+          },
+          reviews: [
+            {
+              userName: "袁先生",
+              date: "2024-03-10",
+              rating: 5,
+              title: "家用SUV首选",
+              content: "对比了GLC、X3和Q5L，最后选了Q5L。主要是因为性价比高，终端优惠很大。空间很大，后排坐三个人也不挤。四驱系统在雨雪天很有用，开起来很稳。",
+              tags: ["性价比高", "空间大", "四驱好"]
+            },
+            {
+              userName: "蔡女士",
+              date: "2024-02-15",
+              rating: 4,
+              title: "均衡之选",
+              content: "Q5L是一款很均衡的车，没有明显的短板。外观大气，空间够用，动力也不错。就是内饰的设计有点老气，不如GLC精致。但考虑到价格，还是可以接受的。",
+              tags: ["外观大气", "动力够用", "性价比高"]
+            }
+          ]
+        },
+        "11": {
+          id: 11,
+          name: "丰田 汉兰达",
+          price: "26.88-34.88",
+          priceRange: "厂商指导价",
+          mainImage: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Highlander%20family%20SUV%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          images: [
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Highlander%20family%20SUV%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Highlander%20side%20view%20black%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Highlander%20rear%20view%20black%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Highlander%20interior%20comfortable%20design%20professional%20car%20photo&image_size=landscape_4_3"
+          ],
+          tags: ["中型SUV", "家用", "7座", "可靠"],
+          description: "丰田汉兰达是一款中型家用SUV，以其可靠性、舒适性和7座布局著称。搭载2.0T发动机，提供平顺的驾驶体验。汉兰达是7座SUV市场的标杆车型，深受多孩家庭喜爱。",
+          advantages: [
+            { icon: "👨‍👩‍👧‍👦", title: "7座布局", description: "2+3+2布局，满足多孩家庭出行需求" },
+            { icon: "🛡️", title: "品质可靠", description: "丰田TNGA架构，品质有保障，保值率高" },
+            { icon: "🛋️", title: "舒适平顺", description: "悬挂调校舒适，乘坐体验一流" },
+            { icon: "📦", title: "空间大", description: "第三排空间宽敞，后备箱容积大" }
+          ],
+          specs: {
+            level: "中型SUV",
+            bodyType: "SUV",
+            fuelType: "汽油",
+            transmission: "手自一体",
+            displacement: "2.0T",
+            maxPower: "220马力",
+            driveType: "前置前驱/四驱",
+            seats: "7座"
+          },
+          reviews: [
+            {
+              userName: "冯先生",
+              date: "2024-03-22",
+              rating: 5,
+              title: "多孩家庭首选",
+              content: "家里两个孩子，还有老人，汉兰达真的太适合了。7座布局，第三排虽然不如前两排宽敞，但坐孩子完全没问题。后备箱空间超大，婴儿车、行李都能装下。丰田的品质也让人放心。",
+              tags: ["空间大", "7座实用", "品质可靠"]
+            },
+            {
+              userName: "郭女士",
+              date: "2024-02-25",
+              rating: 4,
+              title: "家用神车，就是贵了点",
+              content: "汉兰达确实是一款好车，空间大，品质可靠。但价格确实不便宜，而且几乎没有优惠。2.0T的动力只能说够用，急加速的时候有点肉。如果预算够的话还是值得买的。",
+              tags: ["空间大", "品质可靠", "价格略高"]
+            }
+          ]
+        },
+        "12": {
+          id: 12,
+          name: "丰田 RAV4",
+          price: "17.68-26.38",
+          priceRange: "厂商指导价",
+          mainImage: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20RAV4%20compact%20SUV%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          images: [
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20RAV4%20compact%20SUV%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20RAV4%20side%20view%20white%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20RAV4%20rear%20view%20white%20color%20professional%20car%20photo&image_size=landscape_4_3",
+            "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20RAV4%20interior%20practical%20design%20professional%20car%20photo&image_size=landscape_4_3"
+          ],
+          tags: ["紧凑型SUV", "家用", "越野", "省油"],
+          description: "丰田RAV4是一款紧凑型家用SUV，以其可靠性、舒适性和越野性能著称。搭载2.0L、2.5L自然吸气发动机以及混动系统，提供平顺的驾驶体验。RAV4是全球最畅销的SUV车型之一，深受年轻人和家庭用户喜爱。",
+          advantages: [
+            { icon: "🏔️", title: "越野能力", description: "TNGA-K平台，四驱系统，具备一定越野能力" },
+            { icon: "⛽", title: "经济省油", description: "混动版油耗低至4.7L/100km，用车成本低" },
+            { icon: "🛡️", title: "品质可靠", description: "丰田品质，故障率低，保值率高" },
+            { icon: "💰", title: "性价比高", description: "17万起售，配置丰富，入手门槛低" }
+          ],
+          specs: {
+            level: "紧凑型SUV",
+            bodyType: "SUV",
+            fuelType: "汽油/混动",
+            transmission: "CVT/E-CVT",
+            displacement: "2.0L/2.5L",
+            maxPower: "178马力",
+            driveType: "前置前驱/四驱",
+            seats: "5座"
+          },
+          reviews: [
+            {
+              userName: "韩先生",
+              date: "2024-03-18",
+              rating: 5,
+              title: "年轻人的第一台SUV",
+              content: "工作两年，买了RAV4作为第一台车。外观硬朗，很有越野范儿。混动版油耗真的很低，市区开才5个油左右。空间也不错，后排坐三个人也不挤。丰田的品质让人放心。",
+              tags: ["外观好看", "油耗低", "品质可靠"]
+            },
+            {
+              userName: "唐女士",
+              date: "2024-02-22",
+              rating: 4,
+              title: "家用代步好选择",
+              content: "RAV4是一款很实用的车，空间够用，油耗低，保养便宜。就是内饰的塑料感有点重，科技感不如竞品。但考虑到价格和可靠性，还是值得购买的。",
+              tags: ["油耗低", "空间够用", "价格实惠"]
+            }
+          ]
         }
       };
       
