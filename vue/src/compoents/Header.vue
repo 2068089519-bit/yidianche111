@@ -6,7 +6,7 @@
       </div>
       <div class="header-center">
         <div class="search-btn" @click="showSearchModal = true">
-          <i class="ydc-icon ydc-icon-search"></i>
+          <i class="ydc-icon ydc-icon-find"></i>
           <span>搜索车型</span>
         </div>
       </div>
@@ -481,7 +481,7 @@ export default Vue.extend({
           id: 1,
           name: "奔驰 E级",
           price: "43.68-55.60",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20E%20Class%20luxury%20sedan%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car1/400/300",
           tags: ["中大型车", "豪华", "舒适", "商务"],
           brand: "奔驰"
         },
@@ -489,7 +489,7 @@ export default Vue.extend({
           id: 2,
           name: "宝马 3系",
           price: "29.99-39.99",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%203%20Series%20sports%20sedan%20blue%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car2/400/300",
           tags: ["中型车", "运动", "操控", "驾驶乐趣"],
           brand: "宝马"
         },
@@ -497,7 +497,7 @@ export default Vue.extend({
           id: 3,
           name: "奥迪 A6L",
           price: "42.79-65.68",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A6L%20executive%20sedan%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car3/400/300",
           tags: ["中大型车", "商务", "科技", "豪华"],
           brand: "奥迪"
         },
@@ -505,7 +505,7 @@ export default Vue.extend({
           id: 4,
           name: "丰田 凯美瑞",
           price: "17.98-26.98",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Camry%20family%20sedan%20silver%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car4/400/300",
           tags: ["中型车", "家用", "可靠", "省油"],
           brand: "丰田"
         },
@@ -513,7 +513,7 @@ export default Vue.extend({
           id: 5,
           name: "奔驰 C级",
           price: "32.52-37.73",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20C%20Class%20compact%20luxury%20sedan%20red%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car5/400/300",
           tags: ["中型车", "豪华", "运动", "时尚"],
           brand: "奔驰"
         },
@@ -521,7 +521,7 @@ export default Vue.extend({
           id: 6,
           name: "奔驰 GLC",
           price: "42.78-53.13",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20GLC%20luxury%20SUV%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car6/400/300",
           tags: ["中型SUV", "豪华", "越野", "家用"],
           brand: "奔驰"
         },
@@ -529,7 +529,7 @@ export default Vue.extend({
           id: 7,
           name: "宝马 5系",
           price: "43.65-56.25",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%205%20Series%20executive%20sedan%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car7/400/300",
           tags: ["中大型车", "豪华", "商务", "运动"],
           brand: "宝马"
         },
@@ -537,7 +537,7 @@ export default Vue.extend({
           id: 8,
           name: "宝马 X5",
           price: "61.50-80.49",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%20X5%20luxury%20SUV%20silver%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car8/400/300",
           tags: ["中大型SUV", "豪华", "运动", "越野"],
           brand: "宝马"
         },
@@ -545,7 +545,7 @@ export default Vue.extend({
           id: 9,
           name: "奥迪 A4L",
           price: "30.68-39.68",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A4L%20compact%20luxury%20sedan%20blue%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car9/400/300",
           tags: ["中型车", "豪华", "运动", "时尚"],
           brand: "奥迪"
         },
@@ -553,7 +553,7 @@ export default Vue.extend({
           id: 10,
           name: "奥迪 Q5L",
           price: "39.75-48.88",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20Q5L%20luxury%20SUV%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car10/400/300",
           tags: ["中型SUV", "豪华", "家用", "越野"],
           brand: "奥迪"
         },
@@ -561,7 +561,7 @@ export default Vue.extend({
           id: 11,
           name: "丰田 汉兰达",
           price: "26.88-34.88",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Highlander%20family%20SUV%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car11/400/300",
           tags: ["中型SUV", "家用", "7座", "可靠"],
           brand: "丰田"
         },
@@ -569,7 +569,7 @@ export default Vue.extend({
           id: 12,
           name: "丰田 RAV4",
           price: "17.68-26.38",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20RAV4%20compact%20SUV%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car12/400/300",
           tags: ["紧凑型SUV", "家用", "越野", "省油"],
           brand: "丰田"
         }
