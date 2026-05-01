@@ -47,67 +47,41 @@ export default Vue.extend({
         },
         {
           name: "meun_manage",
-          key: "manage",
+          key: "car",
           items: [
             {
-              cnName: "管理",
+              cnName: "选车",
               icon: "ydc-icon ydc-icon-file fl",
               isActive: false,
-              isDisabled: true
-            },
-            {
-              cnName: "内容管理",
-              icon: "",
-              isActive: false,
               isDisabled: false,
-              routerName: "/admin/articlemanage"
-            },
-            {
-              cnName: "内容同步",
-              icon: "",
-              isActive: false,
-              isDisabled: false,
-              routerName: "/admin/articlesync"
-            },
-            {
-              cnName: "素材管理",
-              icon: "",
-              isActive: false,
-              isDisabled: false,
-              routerName: "/admin/assets"
+              routerName: "/admin/carSelect",
+              isDropdown: true
             }
           ]
         },
         {
           name: "meun_manage",
-          key: "data",
+          key: "secondhand",
           items: [
             {
-              cnName: "数据",
+              cnName: "二手车",
               icon: "ydc-icon ydc-icon-record fl",
               isActive: false,
-              isDisabled: true
-            },
+              isDisabled: false,
+              routerName: "/admin/secondhand"
+            }
+          ]
+        },
+        {
+          name: "meun_manage",
+          key: "rental",
+          items: [
             {
-              cnName: "订阅数据",
-              icon: "",
+              cnName: "租车",
+              icon: "ydc-icon ydc-icon-customer fl",
               isActive: false,
               isDisabled: false,
-              routerName: "/admin/subscribe"
-            },
-            {
-              cnName: "内容数据",
-              icon: "",
-              isActive: false,
-              isDisabled: false,
-              routerName: "/admin/contentdata"
-            },
-            {
-              cnName: "指数星级",
-              icon: "",
-              isActive: false,
-              isDisabled: false,
-              routerName: "/admin/starlevel"
+              routerName: "/admin/rental"
             }
           ]
         },

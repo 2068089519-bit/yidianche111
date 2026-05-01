@@ -1,5 +1,5 @@
 let developmentConfig = {
-  dbPath: 'mongodb://192.168.1.68:27017/yidianche'
+  dbPath: 'mongodb://localhost:27017/yidianche'
 }
 module.exports = {
   ...require('./common'),
