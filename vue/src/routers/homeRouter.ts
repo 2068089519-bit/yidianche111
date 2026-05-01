@@ -12,6 +12,10 @@ import AccountInfo from '../pages/AccountInfo.vue'
 import AccoutInfoEdit from '../pages/AccountInfoEdit.vue'
 import AccountStatus from '../pages/AccountStatus.vue'
 import HelperHotQuestion from '../pages/HelperHotQuestion.vue'
+import CarSelect from '../pages/CarSelect.vue';
+import Secondhand from '../pages/Secondhand.vue';
+import Rental from '../pages/Rental.vue';
+import CarDetail from '../pages/CarDetail.vue';
 export default new VueRoter({
   routes: [
     {
@@ -82,6 +86,26 @@ export default new VueRoter({
     //   path: '/helper/index',
     //   name: 'helperindex',
     //   component: HelperHotQuestion
-    // }
+    // },
+    {
+      path: '/admin/carSelect',
+      name: 'carSelect',
+      component: CarSelect
+    },
+    {
+      path: '/admin/secondhand',
+      name: 'secondhand',
+      component: Secondhand
+    },
+    {
+      path: '/admin/rental',
+      name: 'rental',
+      component: Rental
+    },
+    {
+      path: '/admin/carDetail/:id',
+      name: 'carDetail',
+      component: CarDetail
+    }
   ]
 })
