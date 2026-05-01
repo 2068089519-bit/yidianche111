@@ -10,7 +10,7 @@
         </div>
       </div>
       <div class="hero-image">
-        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Luxury%20cars%20showcase%20modern%20dealership%20professional%20photography&image_size=landscape_4_3" alt="汽车展示" />
+        <img src="https://picsum.photos/seed/home-banner/800/600" alt="汽车展示" />
       </div>
     </div>
     
@@ -230,7 +230,7 @@ export default Vue.extend({
           id: 1,
           name: "奔驰 E级",
           price: "43.68",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20E%20Class%20luxury%20sedan%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car1-1/800/600",
           tags: ["中大型车", "豪华"],
           isNew: false,
           isHot: true
@@ -239,7 +239,7 @@ export default Vue.extend({
           id: 2,
           name: "宝马 3系",
           price: "29.99",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%203%20Series%20sports%20sedan%20blue%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car2-1/800/600",
           tags: ["中型车", "运动"],
           isNew: true,
           isHot: true
@@ -248,7 +248,7 @@ export default Vue.extend({
           id: 3,
           name: "奥迪 A6L",
           price: "42.79",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A6L%20executive%20sedan%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car3-1/800/600",
           tags: ["中大型车", "商务"],
           isNew: false,
           isHot: true
@@ -257,7 +257,7 @@ export default Vue.extend({
           id: 4,
           name: "丰田 凯美瑞",
           price: "17.98",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Camry%20family%20sedan%20silver%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car4-1/800/600",
           tags: ["中型车", "家用"],
           isNew: false,
           isHot: false
@@ -269,33 +269,33 @@ export default Vue.extend({
           name: "销量榜",
           key: "sales",
           items: [
-            { id: 1, name: "奔驰 E级", price: "43.68", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20E%20Class%20luxury%20sedan%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 12580, heat: 98 },
-            { id: 2, name: "宝马 3系", price: "29.99", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%203%20Series%20sports%20sedan%20blue%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 10890, heat: 95 },
-            { id: 3, name: "奥迪 A6L", price: "42.79", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A6L%20executive%20sedan%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 9560, heat: 92 },
-            { id: 4, name: "丰田 凯美瑞", price: "17.98", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Camry%20family%20sedan%20silver%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 8750, heat: 88 },
-            { id: 5, name: "本田 雅阁", price: "16.98", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Honda%20Accord%20sedan%20red%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 7890, heat: 85 }
+            { id: 1, name: "奔驰 E级", price: "43.68", image: "https://picsum.photos/seed/car1-1/800/600", sales: 12580, heat: 98 },
+            { id: 2, name: "宝马 3系", price: "29.99", image: "https://picsum.photos/seed/car2-1/800/600", sales: 10890, heat: 95 },
+            { id: 3, name: "奥迪 A6L", price: "42.79", image: "https://picsum.photos/seed/car3-1/800/600", sales: 9560, heat: 92 },
+            { id: 4, name: "丰田 凯美瑞", price: "17.98", image: "https://picsum.photos/seed/car4-1/800/600", sales: 8750, heat: 88 },
+            { id: 5, name: "本田 雅阁", price: "16.98", image: "https://picsum.photos/seed/car13-1/800/600", sales: 7890, heat: 85 }
           ]
         },
         {
           name: "热度榜",
           key: "heat",
           items: [
-            { id: 2, name: "宝马 3系", price: "29.99", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%203%20Series%20sports%20sedan%20blue%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 10890, heat: 99 },
-            { id: 1, name: "奔驰 E级", price: "43.68", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20E%20Class%20luxury%20sedan%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 12580, heat: 97 },
-            { id: 6, name: "特斯拉 Model 3", price: "26.14", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Tesla%20Model%203%20electric%20car%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 6540, heat: 96 },
-            { id: 3, name: "奥迪 A6L", price: "42.79", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A6L%20executive%20sedan%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 9560, heat: 93 },
-            { id: 7, name: "理想 L7", price: "31.98", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Li%20Auto%20L7%20SUV%20silver%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 5890, heat: 91 }
+            { id: 2, name: "宝马 3系", price: "29.99", image: "https://picsum.photos/seed/car2-1/800/600", sales: 10890, heat: 99 },
+            { id: 1, name: "奔驰 E级", price: "43.68", image: "https://picsum.photos/seed/car1-1/800/600", sales: 12580, heat: 97 },
+            { id: 6, name: "特斯拉 Model 3", price: "26.14", image: "https://picsum.photos/seed/car14-1/800/600", sales: 6540, heat: 96 },
+            { id: 3, name: "奥迪 A6L", price: "42.79", image: "https://picsum.photos/seed/car3-1/800/600", sales: 9560, heat: 93 },
+            { id: 7, name: "理想 L7", price: "31.98", image: "https://picsum.photos/seed/car15-1/800/600", sales: 5890, heat: 91 }
           ]
         },
         {
           name: "口碑榜",
           key: "reviews",
           items: [
-            { id: 1, name: "奔驰 E级", price: "43.68", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20E%20Class%20luxury%20sedan%20white%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 12580, heat: 98 },
-            { id: 4, name: "丰田 凯美瑞", price: "17.98", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Toyota%20Camry%20family%20sedan%20silver%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 8750, heat: 95 },
-            { id: 2, name: "宝马 3系", price: "29.99", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%203%20Series%20sports%20sedan%20blue%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 10890, heat: 94 },
-            { id: 5, name: "本田 雅阁", price: "16.98", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Honda%20Accord%20sedan%20red%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 7890, heat: 92 },
-            { id: 3, name: "奥迪 A6L", price: "42.79", image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Audi%20A6L%20executive%20sedan%20black%20color%20front%20view%20professional%20car%20photo&image_size=landscape_4_3", sales: 9560, heat: 91 }
+            { id: 1, name: "奔驰 E级", price: "43.68", image: "https://picsum.photos/seed/car1-1/800/600", sales: 12580, heat: 98 },
+            { id: 4, name: "丰田 凯美瑞", price: "17.98", image: "https://picsum.photos/seed/car4-1/800/600", sales: 8750, heat: 95 },
+            { id: 2, name: "宝马 3系", price: "29.99", image: "https://picsum.photos/seed/car2-1/800/600", sales: 10890, heat: 94 },
+            { id: 5, name: "本田 雅阁", price: "16.98", image: "https://picsum.photos/seed/car13-1/800/600", sales: 7890, heat: 92 },
+            { id: 3, name: "奥迪 A6L", price: "42.79", image: "https://picsum.photos/seed/car3-1/800/600", sales: 9560, heat: 91 }
           ]
         }
       ];
@@ -304,7 +304,7 @@ export default Vue.extend({
         id: 1,
         title: "2024年北京车展盛大开幕，多款新能源车型首发亮相",
         summary: "2024年北京国际汽车展览会正式拉开帷幕，来自全球的汽车品牌带来了最新的产品和技术。其中，新能源车型成为本届车展的最大亮点，多款纯电和混动车型全球首发...",
-        image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Beijing%20Auto%20Show%202024%20modern%20car%20exhibition%20professional%20photography&image_size=landscape_4_3",
+        image: "https://picsum.photos/seed/home-news1/800/600",
         category: "行业动态",
         source: "汽车之家",
         time: "2小时前"
@@ -314,7 +314,7 @@ export default Vue.extend({
         {
           id: 2,
           title: "特斯拉发布全新Model 3，续航提升至650公里",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Tesla%20Model%203%20new%20model%20electric%20car%20showcase%20professional%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/home-news2/800/600",
           category: "新车发布",
           source: "易车网",
           time: "5小时前"
@@ -322,7 +322,7 @@ export default Vue.extend({
         {
           id: 3,
           title: "奔驰E级中期改款发布，内饰科技感大幅提升",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mercedes%20Benz%20E%20Class%20facelift%202024%20luxury%20interior%20professional%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/home-news3/800/600",
           category: "车型资讯",
           source: "懂车帝",
           time: "8小时前"
@@ -330,7 +330,7 @@ export default Vue.extend({
         {
           id: 4,
           title: "油价调整窗口开启，预计下调0.3元/升",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Gas%20station%20fuel%20price%20sign%20modern%20photography&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/home-news4/800/600",
           category: "政策法规",
           source: "财经网",
           time: "1天前"
@@ -338,7 +338,7 @@ export default Vue.extend({
         {
           id: 5,
           title: "宝马X5国产版正式上市，起售价59.89万元",
-          image: "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BMW%20X5%20SUV%202024%20model%20black%20color%20professional%20photo&image_size=landscape_4_3",
+          image: "https://picsum.photos/seed/car8-1/800/600",
           category: "新车上市",
           source: "汽车之家",
           time: "1天前"
