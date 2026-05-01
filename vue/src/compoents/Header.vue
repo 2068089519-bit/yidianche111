@@ -916,7 +916,7 @@ export default Vue.extend({
     handleLogout() {
       this.showUserMenu = false;
       if (confirm("确定要退出登录吗？")) {
-        this.$router.push("/login");
+        this.$root_router.push("/login");
       }
     }
   },
