@@ -1637,4 +1637,5 @@ export default Vue.extend({
   font-size: 13px;
   color: #999;
 }
+</style>
 
