@@ -11,123 +11,187 @@
     <div class="status-section">
       <div class="status-overview">
         <div class="overview-card">
-        <div class="overview-header">
-          <span class="overview-icon">🔋</span>
-          <span class="overview-title">账号概况</span>
-        </div>
-        <div class="overview-content">
-          <div class="status-item">
-            <span class="status-label">账号状态</span>
-            <span class="status-value status-active">
-              <span class="status-dot"></span>
-              正常
-            </span>
+          <div class="overview-header">
+            <div class="account-icon">
+              <img :src="userInfo.avatar" alt="头像" class="account-avatar" />
+              <div class="status-badge" :class="userInfo.accountStatus === '正常' ? 'active' : 'warning'">
+                <span class="status-dot"></span>
+                {{ userInfo.accountStatus }}
+              </div>
+            </div>
+            <div class="account-info">
+              <div class="account-name">{{ userInfo.username }}</div>
+              <div class="member-level">
+                <span class="vip-badge">{{ userInfo.memberLevel }}</span>
+              </div>
+            </div>
           </div>
-          <div class="status-item">
-            <span class="status-label">会员等级</span>
-            <span class="status-value">
-              <span class="vip-badge">黄金会员</span>
-            </span>
-          </div>
-          <div class="status-item">
-            <span class="status-label">会员有效期</span>
-            <span class="status-value">{{ vipExpireDate }}</span>
-          </div>
-          <div class="status-item">
-            <span class="status-label">积分余额</span>
-            <span class="status-value highlight">{{ points }} 积分</span>
+          <div class="overview-stats">
+            <div class="stat-item">
+              <div class="stat-value">{{ userInfo.points }}</div>
+              <div class="stat-label">积分余额</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">{{ userInfo.coupons }}</div>
+              <div class="stat-label">可用优惠券</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">{{ userInfo.followedCars }}</div>
+              <div class="stat-label">关注车型</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">{{ userInfo.consultations }}</div>
+              <div class="stat-label">咨询次数</div>
+            </div>
           </div>
         </div>
       </div>
       
-      <div class="privileges-card">
+      <div class="info-card">
         <div class="card-header">
           <span class="card-icon">⭐</span>
           <span class="card-title">会员特权</span>
         </div>
-        <div class="privileges-list">
-          <div 
-            v-for="(privilege, index) in privileges" 
-            :key="index" 
-            class="privilege-item"
-          >
-            <div class="privilege-icon">{{ privilege.icon }}</div>
-            <div class="privilege-info">
-              <div class="privilege-name">{{ privilege.name }}</div>
-              <div class="privilege-desc">{{ privilege.description }}</div>
-            </div>
-            <div class="privilege-status">
-              <span :class="['status-badge', privilege.isActive ? 'active' : 'inactive']">
-                {{ privilege.isActive ? '已开通' : '未开通' }}
-              </span>
+        <div class="card-content">
+          <div class="privileges-list">
+            <div 
+              v-for="(privilege, index) in privileges" 
+              :key="index" 
+              class="privilege-item"
+            >
+              <div class="privilege-icon">{{ privilege.icon }}</div>
+              <div class="privilege-info">
+                <div class="privilege-name">{{ privilege.name }}</div>
+                <div class="privilege-desc">{{ privilege.description }}</div>
+              </div>
+              <div class="privilege-status">
+                <span :class="['status-badge', privilege.isActive ? 'active' : 'inactive']">
+                  {{ privilege.isActive ? '已开通' : '未开通' }}
+                </span>
+              </div>
             </div>
           </div>
         </div>
       </div>
       
-      <div class="activity-card">
+      <div class="info-card">
         <div class="card-header">
           <span class="card-icon">📊</span>
-          <span class="card-title">购车活动记录</span>
+          <span class="card-title">购车统计</span>
         </div>
-        <div class="activity-table">
-          <table>
-            <thead>
-              <tr>
-                <th>活动名称</th>
-                <th>参与时间</th>
-                <th>状态</th>
-                <th>获得奖励</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-for="(activity, index) in activities" :key="index">
-                <td>{{ activity.name }}</td>
-                <td>{{ activity.time }}</td>
-                <td>
-                  <span :class="['activity-status', activity.status]">
-                    {{ activity.statusText }}
-                  </span>
-                </td>
-                <td>{{ activity.reward }}</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="card-content">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-card-icon">👁️</div>
+              <div class="stat-card-info">
+                <div class="stat-card-value">{{ stats.viewedCars }}</div>
+                <div class="stat-card-label">浏览车型</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-card-icon">❤️</div>
+              <div class="stat-card-info">
+                <div class="stat-card-value">{{ stats.favoriteCars }}</div>
+                <div class="stat-card-label">收藏车型</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-card-icon">📞</div>
+              <div class="stat-card-info">
+                <div class="stat-card-value">{{ stats.consultations }}</div>
+                <div class="stat-card-label">咨询次数</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-card-icon">🎁</div>
+              <div class="stat-card-info">
+                <div class="stat-card-value">{{ stats.couponsUsed }}</div>
+                <div class="stat-card-label">已用优惠券</div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
       
-      <div class="stats-card">
+      <div class="info-card">
         <div class="card-header">
-          <span class="card-icon">📈</span>
-          <span class="card-title">购车统计</span>
+          <span class="card-icon">📋</span>
+          <span class="card-title">购车活动记录</span>
         </div>
-        <div class="stats-grid">
-          <div class="stat-item">
-            <div class="stat-icon">👁️</div>
-            <div class="stat-info">
-              <div class="stat-value">{{ stats.viewedCars }}</div>
-              <div class="stat-label">浏览车型</div>
-            </div>
+        <div class="card-content">
+          <div class="activity-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>活动名称</th>
+                  <th>参与时间</th>
+                  <th>状态</th>
+                  <th>获得奖励</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="(activity, index) in activities" :key="index">
+                  <td>{{ activity.name }}</td>
+                  <td>{{ activity.time }}</td>
+                  <td>
+                    <span :class="['activity-status', activity.status]">
+                      {{ activity.statusText }}
+                    </span>
+                  </td>
+                  <td>{{ activity.reward }}</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
-          <div class="stat-item">
-            <div class="stat-icon">❤️</div>
-            <div class="stat-info">
-              <div class="stat-value">{{ stats.favoriteCars }}</div>
-              <div class="stat-label">收藏车型</div>
+        </div>
+      </div>
+      
+      <div class="info-card">
+        <div class="card-header">
+          <span class="card-icon">🔧</span>
+          <span class="card-title">账号安全</span>
+        </div>
+        <div class="card-content">
+          <div class="security-list">
+            <div class="security-item">
+              <div class="security-info">
+                <div class="security-name">登录密码</div>
+                <div class="security-desc">用于账号登录验证</div>
+              </div>
+              <div class="security-action">
+                <span class="security-status set">已设置</span>
+                <button class="modify-btn">修改</button>
+              </div>
             </div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-icon">📞</div>
-            <div class="stat-info">
-              <div class="stat-value">{{ stats.consultations }}</div>
-              <div class="stat-label">咨询次数</div>
+            <div class="security-item">
+              <div class="security-info">
+                <div class="security-name">绑定手机</div>
+                <div class="security-desc">当前绑定：{{ userInfo.phone }}</div>
+              </div>
+              <div class="security-action">
+                <span class="security-status set">已绑定</span>
+                <button class="modify-btn">更换</button>
+              </div>
             </div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-icon">🎁</div>
-            <div class="stat-info">
-              <div class="stat-value">{{ stats.coupons }}</div>
-              <div class="stat-label">可用优惠券</div>
+            <div class="security-item">
+              <div class="security-info">
+                <div class="security-name">绑定邮箱</div>
+                <div class="security-desc">当前绑定：{{ userInfo.email }}</div>
+              </div>
+              <div class="security-action">
+                <span class="security-status set">已绑定</span>
+                <button class="modify-btn">更换</button>
+              </div>
+            </div>
+            <div class="security-item">
+              <div class="security-info">
+                <div class="security-name">实名认证</div>
+                <div class="security-desc">用于购车身份验证</div>
+              </div>
+              <div class="security-action">
+                <span class="security-status unset">未认证</span>
+                <button class="modify-btn primary">去认证</button>
+              </div>
             </div>
           </div>
         </div>
@@ -138,6 +202,19 @@
 
 <script lang="ts">
 import Vue from "vue";
+
+interface UserInfo {
+  username: string;
+  avatar: string;
+  accountStatus: string;
+  memberLevel: string;
+  points: number;
+  coupons: number;
+  followedCars: number;
+  consultations: number;
+  phone: string;
+  email: string;
+}
 
 interface Privilege {
   icon: string;
@@ -158,15 +235,25 @@ interface Stats {
   viewedCars: number;
   favoriteCars: number;
   consultations: number;
-  coupons: number;
+  couponsUsed: number;
 }
 
 export default Vue.extend({
   name: "AccountStatus",
   data() {
     return {
-      vipExpireDate: "2025-06-15",
-      points: 2580,
+      userInfo: {
+        username: "一点车用户",
+        avatar: "../images/photo.png",
+        accountStatus: "正常",
+        memberLevel: "黄金会员",
+        points: 2580,
+        coupons: 3,
+        followedCars: 12,
+        consultations: 8,
+        phone: "138****8888",
+        email: "zhangsan@example.com"
+      } as UserInfo,
       privileges: [
         {
           icon: "🎁",
@@ -226,7 +313,7 @@ export default Vue.extend({
         viewedCars: 156,
         favoriteCars: 12,
         consultations: 8,
-        coupons: 3
+        couponsUsed: 5
       } as Stats
     };
   },
@@ -291,89 +378,118 @@ export default Vue.extend({
 
 .overview-card {
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  border-radius: 12px;
-  padding: 24px;
+  border-radius: 16px;
+  padding: 30px;
   color: white;
+  box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
 }
 
 .overview-header {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-bottom: 20px;
-}
-
-.overview-icon {
-  font-size: 24px;
-}
-
-.overview-title {
-  font-size: 18px;
-  font-weight: 600;
-}
-
-.overview-content {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
+  margin-bottom: 30px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-.status-item {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+.account-icon {
+  position: relative;
 }
 
-.status-label {
-  font-size: 13px;
-  opacity: 0.8;
+.account-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  object-fit: cover;
 }
 
-.status-value {
-  font-size: 16px;
-  font-weight: 600;
-}
-
-.status-value.status-active {
+.status-badge {
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
+  padding: 4px 12px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.status-badge.active {
+  background: rgba(74, 222, 128, 0.2);
+}
+
+.status-badge.warning {
+  background: rgba(255, 165, 0, 0.2);
 }
 
 .status-dot {
-  width: 8px;
-  height: 8px;
-  background: #4ade80;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
+  background: #bbb;
+}
+
+.status-badge.active .status-dot {
+  background: #4ade80;
   animation: pulse 2s infinite;
 }
 
 @keyframes pulse {
-  0%, 100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.5;
-  }
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.account-info {
+  flex: 1;
+}
+
+.account-name {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
 }
 
 .vip-badge {
   display: inline-block;
-  padding: 4px 12px;
-  background: rgba(255, 215, 0);
+  padding: 6px 16px;
+  background: linear-gradient(135deg, #ffd700 0%, #ffb700 100%);
   color: #8b4513;
-  border-radius: 4px;
-  font-size: 13px;
+  border-radius: 20px;
+  font-size: 14px;
   font-weight: 600;
 }
 
-.status-value.highlight {
-  color: #ffd700;
+.overview-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
 }
 
-.privileges-card,
-.activity-card,
-.stats-card {
+.stat-item {
+  text-align: center;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.info-card {
   background: white;
   border-radius: 12px;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
@@ -399,8 +515,12 @@ export default Vue.extend({
   color: #333;
 }
 
-.privileges-list {
+.card-content {
   padding: 10px 0;
+}
+
+.privileges-list {
+  padding: 0;
 }
 
 .privilege-item {
@@ -468,6 +588,52 @@ export default Vue.extend({
   color: #999;
 }
 
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px 24px;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #f9fafc;
+  border-radius: 12px;
+  transition: all 0.3s;
+}
+
+.stat-card:hover {
+  background: #f0f3ff;
+  transform: translateY(-2px);
+}
+
+.stat-card-icon {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.stat-card-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.stat-card-label {
+  font-size: 13px;
+  color: #999;
+}
+
 .activity-table {
   padding: 20px 24px;
 }
@@ -515,53 +681,134 @@ export default Vue.extend({
   color: #ff9800;
 }
 
-.stats-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-  padding: 24px;
+.security-list {
+  padding: 0;
 }
 
-.stat-item {
+.security-item {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 20px;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.3s;
+}
+
+.security-item:last-child {
+  border-bottom: none;
+}
+
+.security-item:hover {
   background: #f9fafc;
-  border-radius: 10px;
+}
+
+.security-info {
+  flex: 1;
+}
+
+.security-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.security-desc {
+  font-size: 13px;
+  color: #999;
+}
+
+.security-action {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.security-status {
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.security-status.set {
+  background: #e8f5e9;
+  color: #4caf50;
+}
+
+.security-status.unset {
+  background: #fff3e0;
+  color: #ff9800;
+}
+
+.modify-btn {
+  padding: 6px 16px;
+  background: transparent;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #666;
+  cursor: pointer;
   transition: all 0.3s;
 }
 
-.stat-item:hover {
-  background: #f0f3ff;
-  transform: translateY(-2px);
+.modify-btn:hover {
+  border-color: #667eea;
+  color: #667eea;
 }
 
-.stat-icon {
-  width: 50px;
-  height: 50px;
+.modify-btn.primary {
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 24px;
+  border: none;
+  color: white;
 }
 
-.stat-info {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
+.modify-btn.primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
 }
 
-.stat-value {
-  font-size: 24px;
-  font-weight: 700;
-  color: #333;
+@media (max-width: 1024px) {
+  .overview-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
-.stat-label {
-  font-size: 13px;
-  color: #999;
+@media (max-width: 640px) {
+  .overview-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .overview-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .security-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .security-action {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .activity-table {
+    overflow-x: auto;
+  }
+  
+  .activity-table table {
+    min-width: 500px;
+  }
 }
 </style>
