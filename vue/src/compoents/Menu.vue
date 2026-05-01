@@ -35,13 +35,6 @@ export default Vue.extend({
               isCur: true,
               isDisabled: false,
               routerName: "/admin/home"
-            },
-            {
-              cnName: "发布",
-              icon: "ydc-icon ydc-icon-find fl",
-              isActive: false,
-              isDisabled: false,
-              routerName: "/admin/publish"
             }
           ]
         },
@@ -194,36 +187,95 @@ export default Vue.extend({
 
 <style scope>
 .menu {
-  background: #f4f4f4;
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
   width: 100%;
   height: 100%;
   text-align: center;
-  color: #666;
+  color: rgba(255, 255, 255, 0.8);
   font-size: 14px;
   padding-top: 20px;
+  border-radius: 8px;
 }
+
 .menu_index {
   border-top: 0px !important;
 }
+
 .menu ul {
-  padding: 15px 0 15px;
-  border-top: 1px solid #ddd;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 0 10px;
 }
+
 .menu li {
   list-style: none;
-  height: 40px;
-  line-height: 20px;
+  height: 45px;
+  line-height: 45px;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding-right: 15px;
-  translate: 1s;
+  padding: 0 15px;
+  margin: 5px 10px;
   cursor: pointer;
-  transition: color 0.5s;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  position: relative;
+}
+
+.menu li:hover {
+  background: rgba(102, 126, 234, 0.2);
+  color: white;
+}
+
+.menu li:hover::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 0 3px 3px 0;
+}
+
+.menu li:not(.active):hover {
+  padding-left: 20px;
 }
 
 .active {
-  background: #ff6565;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   color: white;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 25px;
+  background: white;
+  border-radius: 0 4px 4px 0;
+}
+
+.active::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
 }
 </style>

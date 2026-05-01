@@ -95,15 +95,18 @@ export default Vue.extend({
     };
   },
   watch: {
-    visible(val: boolean) {
-      this.isVisible = val;
-      if (val) {
-        this.$nextTick(() => {
-          const input = this.$refs.inputRef as HTMLInputElement;
-          if (input) input.focus();
-          this.scrollToBottom();
-        });
-      }
+    visible: {
+      handler(val: boolean) {
+        this.isVisible = val;
+        if (val) {
+          this.$nextTick(() => {
+            const input = this.$refs.inputRef as HTMLInputElement;
+            if (input) input.focus();
+            this.scrollToBottom();
+          });
+        }
+      },
+      immediate: true
     }
   },
   created() {
