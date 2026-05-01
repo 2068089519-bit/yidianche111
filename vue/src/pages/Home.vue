@@ -158,7 +158,7 @@
           </div>
           <div class="link-arrow">→</div>
         </div>
-        <div class="quick-link-item">
+        <div class="quick-link-item" @click="openCustomerService">
           <div class="link-icon">💬</div>
           <div class="link-text">
             <div class="link-title">在线客服</div>
@@ -168,11 +168,14 @@
         </div>
       </div>
     </div>
+    
+    <CustomerService :visible.sync="showCustomerService" />
   </div>
 </template>
 
 <script lang="ts">
 import Vue from "vue";
+import CustomerService from "../compoents/CustomerService.vue";
 
 interface HotModel {
   id: number;
@@ -211,8 +214,12 @@ interface News {
 
 export default Vue.extend({
   name: "Home",
+  components: {
+    CustomerService
+  },
   data() {
     return {
+      showCustomerService: false,
       hotModels: [] as HotModel[],
       activeRankingTab: 0,
       rankingTabs: [] as RankingTab[],
@@ -362,6 +369,9 @@ export default Vue.extend({
     },
     viewNews(news: News) {
       alert(`查看新闻：${news.title}`);
+    },
+    openCustomerService() {
+      this.showCustomerService = true;
     }
   }
 });

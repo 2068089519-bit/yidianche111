@@ -18,10 +18,7 @@
           <div>
             <div class="user_info_nickname">张三</div>
             <div>
-              <span class="user_info_account_status">账号审核中</span>
-              <span>
-                <i class="ydc-icon ydc-icon-mail user_info_mail"></i>12
-              </span>
+              <span class="user_info_account_status">黄金会员</span>
               <span class="user_info_exit" @click="handleLogout">退出</span>
             </div>
           </div>
@@ -139,8 +136,11 @@
 .user_info_account_status {
   display: inline-block;
   font-size: 12px;
-  padding: 2px 6px;
-  background: #ff6565;
+  padding: 3px 10px;
+  background: linear-gradient(135deg, #ffd700 0%, #ffb700 100%);
+  color: #8b4513;
+  border-radius: 4px;
+  font-weight: 600;
 }
 .user_info_mail {
   height: 12px;
